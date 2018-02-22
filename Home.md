@@ -1,1 +1,0 @@
-## Linguagem Técnica de Programação
