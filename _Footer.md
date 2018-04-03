@@ -1,1 +1,1 @@
-Por: Jorge Clésio  - Fonte: http://desenvolvimentoparaweb.com/css/diferencas-entre-ids-e-classes/
+Por: Jorge Clésio
